@@ -1,0 +1,8 @@
+<resources>
+    <color name="widget_bg">#FFFFFF</color>
+    <color name="widget_card_bg">#F2F0F0</color>
+    <color name="widget_text_primary">#111318</color>
+    <color name="widget_text_secondary">#5F6368</color>
+    <color name="widget_fx_pill_bg">#DCF1FF</color>
+    <color name="widget_fx_pill_text">#0B3D91</color>
+</resources>
